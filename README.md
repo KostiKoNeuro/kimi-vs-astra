@@ -48,3 +48,9 @@ Official list prices per 1M tokens: Kimi K3.1 Pro $2 in / $0.20 cached / $10 out
 Thanks to **Skyline** for running Astra's diorama and Blender tests when my subscription ran out.
 
 This video was made in partnership with **Kimi**. All scores and opinions are my own.
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).
